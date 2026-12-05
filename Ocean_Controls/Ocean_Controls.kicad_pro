@@ -468,7 +468,8 @@
     ],
     "pinned_symbol_libs": [
       "B6B-XH-A",
-      "Cytron_MD13S"
+      "Cytron_MD13S",
+      "B2B-XH-A"
     ]
   },
   "meta": {
@@ -652,7 +653,7 @@
         "uuid": "ee4ce120-0a73-4bfc-9860-cb49060a0c65"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR41-42,#PWR51-55,3.3V_SYS2,J1,MOTOR1",
     "variants": []
   },
   "sheets": [
